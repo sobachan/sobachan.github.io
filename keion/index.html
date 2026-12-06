@@ -1,11 +1,261 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>はじめてのサイト</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRADUATION LIVE 2027 | 総研軽音部</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Serif+JP:wght@400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f3efe6;
+      --brown: #493b30;
+      --sub: #8c7965;
+      --gold: #a68a68;
+      --line: #d5cabb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--brown);
+      font-family: 'Noto Serif JP', serif;
+      min-height: 100vh;
+    }
+
+    /* HEADER */
+
+    header {
+      width: 100%;
+      padding: 28px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .logo {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      letter-spacing: 3px;
+    }
+
+    .header-right {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: var(--sub);
+    }
+
+    /* MAIN */
+
+    main {
+      min-height: calc(100vh - 125px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .hero {
+      width: 100%;
+      max-width: 900px;
+      animation: fadeIn 1.5s ease both;
+    }
+
+    .eyebrow {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      letter-spacing: 5px;
+      color: var(--gold);
+      margin-bottom: 35px;
+    }
+
+    .main-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-size: clamp(65px, 12vw, 125px);
+      line-height: 0.85;
+      letter-spacing: 2px;
+    }
+
+    .main-title span {
+      display: block;
+    }
+
+    .title-divider {
+      width: 45px;
+      height: 1px;
+      background: var(--gold);
+      margin: 42px auto;
+    }
+
+    .event-name {
+      font-size: clamp(16px, 3vw, 22px);
+      letter-spacing: 4px;
+      margin-bottom: 12px;
+    }
+
+    .event-subtitle {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 4px;
+      color: var(--sub);
+    }
+
+    /* DATE */
+
+    .event-date {
+      margin-top: 35px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px;
+      letter-spacing: 3px;
+      color: var(--brown);
+    }
+
+    .date-label {
+      margin-top: 8px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      letter-spacing: 3px;
+      color: var(--sub);
+    }
+
+    /* COMING SOON */
+
+    .coming-soon {
+      margin-top: 65px;
+    }
+
+    .coming-soon h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(35px, 6vw, 52px);
+      font-weight: 400;
+      font-style: italic;
+      letter-spacing: 1px;
+    }
+
+    .coming-soon p {
+      margin-top: 15px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      letter-spacing: 3px;
+      color: var(--sub);
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 25px 20px;
+      text-align: center;
+      border-top: 1px solid var(--line);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      letter-spacing: 3px;
+      color: var(--sub);
+    }
+
+    /* ANIMATION */
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 600px) {
+      header {
+        padding: 22px 6%;
+      }
+
+      .logo {
+        font-size: 10px;
+        letter-spacing: 2px;
+      }
+
+      .header-right {
+        font-size: 8px;
+      }
+
+      main {
+        min-height: calc(100svh - 110px);
+        padding: 60px 15px;
+      }
+
+      .eyebrow {
+        font-size: 9px;
+        letter-spacing: 3px;
+      }
+
+      .event-date {
+        font-size: 26px;
+      }
+
+      .coming-soon {
+        margin-top: 55px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>こんにちは！</h1>
-  <p>はじめてのホームページです。</p>
+
+  <header>
+    <div class="logo">SOKEN KEION CLUB</div>
+    <div class="header-right">GRADUATION LIVE 2027</div>
+  </header>
+
+  <main>
+    <section class="hero">
+
+      <p class="eyebrow">A SPECIAL MUSICAL NIGHT</p>
+
+      <h1 class="main-title">
+        <span>GRADUATION</span>
+        <span>LIVE</span>
+      </h1>
+
+      <div class="title-divider"></div>
+
+      <p class="event-name">総研軽音部 ＆ 有志</p>
+      <p class="event-subtitle">GRADUATION LIVE</p>
+
+      <p class="event-date">2027.03.13</p>
+      <p class="date-label">SATURDAY</p>
+
+      <div class="coming-soon">
+        <h2>Coming Soon...</h2>
+        <p>DETAILS WILL BE ANNOUNCED SOON</p>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    MUSIC CONNECTS US, ALWAYS.
+  </footer>
+
 </body>
 </html>
