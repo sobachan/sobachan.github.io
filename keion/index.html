@@ -4,8 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>GRADUATION LIVE 2027 | 総研軽音部</title>
 
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -24,10 +26,6 @@
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
     }
 
     body {
@@ -52,6 +50,7 @@
       font-family: 'Montserrat', sans-serif;
       font-size: 12px;
       letter-spacing: 3px;
+      text-align: left;
     }
 
     .header-right {
@@ -59,6 +58,7 @@
       font-size: 10px;
       letter-spacing: 2px;
       color: var(--sub);
+      text-align: right;
     }
 
     /* MAIN */
@@ -74,7 +74,9 @@
 
     .hero {
       width: 100%;
-      max-width: 900px;
+      max-width: 1000px;
+      margin: 0 auto;
+      text-align: center;
       animation: fadeIn 1.5s ease both;
     }
 
@@ -84,6 +86,7 @@
       letter-spacing: 5px;
       color: var(--gold);
       margin-bottom: 35px;
+      text-align: center;
     }
 
     .main-title {
@@ -92,6 +95,7 @@
       font-size: clamp(65px, 12vw, 125px);
       line-height: 0.85;
       letter-spacing: 2px;
+      text-align: center;
     }
 
     .main-title span {
@@ -106,9 +110,11 @@
     }
 
     .event-name {
+      font-family: 'Noto Serif JP', serif;
       font-size: clamp(16px, 3vw, 22px);
       letter-spacing: 4px;
       margin-bottom: 12px;
+      text-align: center;
     }
 
     .event-subtitle {
@@ -116,6 +122,7 @@
       font-size: 10px;
       letter-spacing: 4px;
       color: var(--sub);
+      text-align: center;
     }
 
     /* DATE */
@@ -123,9 +130,10 @@
     .event-date {
       margin-top: 35px;
       font-family: 'Cormorant Garamond', serif;
-      font-size: 30px;
+      font-size: 34px;
       letter-spacing: 3px;
       color: var(--brown);
+      text-align: center;
     }
 
     .date-label {
@@ -134,20 +142,23 @@
       font-size: 9px;
       letter-spacing: 3px;
       color: var(--sub);
+      text-align: center;
     }
 
     /* COMING SOON */
 
     .coming-soon {
-      margin-top: 65px;
+      margin-top: 75px;
+      text-align: center;
     }
 
     .coming-soon h2 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(35px, 6vw, 52px);
+      font-size: clamp(38px, 6vw, 55px);
       font-weight: 400;
       font-style: italic;
       letter-spacing: 1px;
+      text-align: center;
     }
 
     .coming-soon p {
@@ -156,6 +167,7 @@
       font-size: 9px;
       letter-spacing: 3px;
       color: var(--sub);
+      text-align: center;
     }
 
     /* FOOTER */
@@ -177,6 +189,7 @@
         opacity: 0;
         transform: translateY(20px);
       }
+
       to {
         opacity: 1;
         transform: translateY(0);
@@ -197,6 +210,7 @@
 
       .header-right {
         font-size: 8px;
+        letter-spacing: 1px;
       }
 
       main {
@@ -210,11 +224,11 @@
       }
 
       .event-date {
-        font-size: 26px;
+        font-size: 30px;
       }
 
       .coming-soon {
-        margin-top: 55px;
+        margin-top: 65px;
       }
     }
   </style>
