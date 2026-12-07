@@ -11,9 +11,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Serif+JP:wght@400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Cormorant+Garamond:ital,wght@1,400&family=Noto+Serif+JP:wght@400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
   <style>
+
     :root {
       --bg: #f3efe6;
       --brown: #493b30;
@@ -28,11 +29,18 @@
       box-sizing: border-box;
     }
 
+    html {
+      width: 100%;
+      overflow-x: hidden;
+    }
+
     body {
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
       background: var(--bg);
       color: var(--brown);
       font-family: 'Noto Serif JP', serif;
-      min-height: 100vh;
     }
 
     /* HEADER */
@@ -49,26 +57,30 @@
     .logo {
       font-family: 'Montserrat', sans-serif;
       font-size: 12px;
+      font-weight: 400;
       letter-spacing: 3px;
-      text-align: left;
+      white-space: nowrap;
     }
 
     .header-right {
       font-family: 'Montserrat', sans-serif;
       font-size: 10px;
+      font-weight: 300;
       letter-spacing: 2px;
       color: var(--sub);
       text-align: right;
+      white-space: nowrap;
     }
 
     /* MAIN */
 
     main {
+      width: 100%;
       min-height: calc(100vh - 125px);
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 70px 20px;
+      padding: 70px 16px;
       text-align: center;
     }
 
@@ -83,23 +95,28 @@
     .eyebrow {
       font-family: 'Montserrat', sans-serif;
       font-size: 11px;
+      font-weight: 300;
       letter-spacing: 5px;
       color: var(--gold);
       margin-bottom: 35px;
       text-align: center;
     }
 
+    /* MAIN TITLE */
+
     .main-title {
-      font-family: 'Cormorant Garamond', serif;
+      width: 100%;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-weight: 400;
-      font-size: clamp(65px, 12vw, 125px);
-      line-height: 0.85;
-      letter-spacing: 2px;
+      font-size: clamp(34px, 9.5vw, 125px);
+      line-height: 0.9;
+      letter-spacing: 1px;
       text-align: center;
     }
 
     .main-title span {
       display: block;
+      white-space: nowrap;
     }
 
     .title-divider {
@@ -109,9 +126,12 @@
       margin: 42px auto;
     }
 
+    /* EVENT NAME */
+
     .event-name {
       font-family: 'Noto Serif JP', serif;
       font-size: clamp(16px, 3vw, 22px);
+      font-weight: 400;
       letter-spacing: 4px;
       margin-bottom: 12px;
       text-align: center;
@@ -120,6 +140,7 @@
     .event-subtitle {
       font-family: 'Montserrat', sans-serif;
       font-size: 10px;
+      font-weight: 300;
       letter-spacing: 4px;
       color: var(--sub);
       text-align: center;
@@ -129,8 +150,9 @@
 
     .event-date {
       margin-top: 35px;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 34px;
+      font-weight: 400;
       letter-spacing: 3px;
       color: var(--brown);
       text-align: center;
@@ -140,6 +162,7 @@
       margin-top: 8px;
       font-family: 'Montserrat', sans-serif;
       font-size: 9px;
+      font-weight: 300;
       letter-spacing: 3px;
       color: var(--sub);
       text-align: center;
@@ -153,8 +176,8 @@
     }
 
     .coming-soon h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(38px, 6vw, 55px);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(38px, 7vw, 55px);
       font-weight: 400;
       font-style: italic;
       letter-spacing: 1px;
@@ -165,6 +188,7 @@
       margin-top: 15px;
       font-family: 'Montserrat', sans-serif;
       font-size: 9px;
+      font-weight: 300;
       letter-spacing: 3px;
       color: var(--sub);
       text-align: center;
@@ -173,11 +197,13 @@
     /* FOOTER */
 
     footer {
-      padding: 25px 20px;
+      width: 100%;
+      padding: 25px 15px;
       text-align: center;
       border-top: 1px solid var(--line);
       font-family: 'Montserrat', sans-serif;
       font-size: 9px;
+      font-weight: 300;
       letter-spacing: 3px;
       color: var(--sub);
     }
@@ -199,6 +225,7 @@
     /* MOBILE */
 
     @media (max-width: 600px) {
+
       header {
         padding: 22px 6%;
       }
@@ -215,11 +242,30 @@
 
       main {
         min-height: calc(100svh - 110px);
-        padding: 60px 15px;
+        padding: 65px 12px;
+      }
+
+      .hero {
+        width: 100%;
       }
 
       .eyebrow {
         font-size: 9px;
+        letter-spacing: 3px;
+        margin-bottom: 35px;
+      }
+
+      .main-title {
+        font-size: clamp(34px, 9.5vw, 55px);
+        letter-spacing: 0;
+      }
+
+      .title-divider {
+        margin: 38px auto;
+      }
+
+      .event-name {
+        font-size: 18px;
         letter-spacing: 3px;
       }
 
@@ -230,7 +276,18 @@
       .coming-soon {
         margin-top: 65px;
       }
+
+      .coming-soon h2 {
+        font-size: 44px;
+      }
+
+      .coming-soon p {
+        font-size: 8px;
+        letter-spacing: 2px;
+      }
+
     }
+
   </style>
 </head>
 
@@ -242,9 +299,12 @@
   </header>
 
   <main>
+
     <section class="hero">
 
-      <p class="eyebrow">A SPECIAL MUSICAL NIGHT</p>
+      <p class="eyebrow">
+        A SPECIAL MUSICAL NIGHT
+      </p>
 
       <h1 class="main-title">
         <span>GRADUATION</span>
@@ -254,17 +314,25 @@
       <div class="title-divider"></div>
 
       <p class="event-name">軽音部 ＆ 有志</p>
-      <p class="event-subtitle">GRADUATION LIVE</p>
+
+      <p class="event-subtitle">
+        GRADUATION LIVE
+      </p>
 
       <p class="event-date">2027.03.13</p>
+
       <p class="date-label">SATURDAY</p>
 
       <div class="coming-soon">
         <h2>Coming Soon...</h2>
-        <p>DETAILS WILL BE ANNOUNCED SOON</p>
+
+        <p>
+          DETAILS WILL BE ANNOUNCED SOON
+        </p>
       </div>
 
     </section>
+
   </main>
 
   <footer>
